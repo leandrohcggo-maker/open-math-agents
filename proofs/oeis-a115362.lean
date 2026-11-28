@@ -4,7 +4,7 @@ import Mathlib.Tactic.NormNum
 namespace A115362
 
 open OMA.S_oeis_a115362 (coefficients powerOfFour)
-open scoped BigOperators LSeries.notation
+open scoped BigOperators
 
 private lemma power_injective : Function.Injective (fun k : ℕ => (4 : ℕ) ^ k) :=
   (show StrictMono (fun k : ℕ => (4 : ℕ) ^ k) from
